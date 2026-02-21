@@ -1,0 +1,15 @@
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\bin\Debug\2.1laba.rpm.exe.config
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\bin\Debug\2.1laba.rpm.exe
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\bin\Debug\2.1laba.rpm.pdb
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\App.g.cs
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm_MarkupCompile.cache
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\MainWindow.baml
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.g.resources
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\_2._1laba.rpm.Properties.Resources.resources
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.exe
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm.pdb
+C:\Users\Admin\source\repos\2.1laba.rpm\2.1laba.rpm\obj\Debug\2.1laba.rpm_MarkupCompile.lref

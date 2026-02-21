@@ -1,0 +1,201 @@
+﻿<Window x:Class="_2._1laba.rpm.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_2._1laba.rpm"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="1150">
+    <Canvas>
+        <StackPanel Name="Panel1" Canvas.Top="200" Canvas.Left="20" Focusable="True" Opacity="0.5">
+            <StackPanel.Resources>
+                <Storyboard x:Key="FocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="50" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="450" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="10" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+                <Storyboard x:Key="UnfocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="200" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="20" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.5" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="0" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="20" Duration="0:0:0.4"/>
+                </Storyboard>
+            </StackPanel.Resources>
+            <StackPanel.Triggers>
+                <EventTrigger RoutedEvent="GotFocus">
+                    <BeginStoryboard Storyboard="{StaticResource FocusAnim}"/>
+                </EventTrigger>
+                <EventTrigger RoutedEvent="LostFocus">
+                    <BeginStoryboard Storyboard="{StaticResource UnfocusAnim}"/>
+                </EventTrigger>
+            </StackPanel.Triggers>
+            <StackPanel.RenderTransform>
+                <TransformGroup>
+                    <SkewTransform AngleY="20"/>
+                </TransformGroup>
+            </StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal" Margin="2">
+                <Button Content="Копировать" Padding="5,2" Margin="1"/>
+                <Button Content="Вставить" Padding="5,2" Margin="1"/>
+                <Button Content="Вырезать" Padding="5,2" Margin="1"/>
+            </StackPanel>
+            <TextBox Text="первый блок" AcceptsReturn="True" MinWidth="150" MinHeight="80" Margin="1"/>
+        </StackPanel>
+
+        <StackPanel Name="Panel2" Canvas.Top="280" Canvas.Left="240" Focusable="True" Opacity="0.5">
+            <StackPanel.Resources>
+                <Storyboard x:Key="FocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="50" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="450" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="10" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+                <Storyboard x:Key="UnfocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="280" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="240" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.5" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="0" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="10" Duration="0:0:0.4"/>
+                </Storyboard>
+            </StackPanel.Resources>
+            <StackPanel.Triggers>
+                <EventTrigger RoutedEvent="GotFocus">
+                    <BeginStoryboard Storyboard="{StaticResource FocusAnim}"/>
+                </EventTrigger>
+                <EventTrigger RoutedEvent="LostFocus">
+                    <BeginStoryboard Storyboard="{StaticResource UnfocusAnim}"/>
+                </EventTrigger>
+            </StackPanel.Triggers>
+            <StackPanel.RenderTransform>
+                <TransformGroup>
+                    <SkewTransform AngleY="10"/>
+                </TransformGroup>
+            </StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal" Margin="2">
+                <Button Content="Копировать" Padding="5,2" Margin="1"/>
+                <Button Content="Вставить" Padding="5,2" Margin="1"/>
+                <Button Content="Вырезать" Padding="5,2" Margin="1"/>
+            </StackPanel>
+            <TextBox Text="второй блок" AcceptsReturn="True" MinWidth="150" MinHeight="80" Margin="1"/>
+        </StackPanel>
+
+        <StackPanel Name="Panel3" Canvas.Top="320" Canvas.Left="460" Focusable="True" Opacity="0.5">
+            <StackPanel.Resources>
+                <Storyboard x:Key="FocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="50" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="450" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="10" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+                <Storyboard x:Key="UnfocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="320" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="460" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.5" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="0" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+            </StackPanel.Resources>
+            <StackPanel.Triggers>
+                <EventTrigger RoutedEvent="GotFocus">
+                    <BeginStoryboard Storyboard="{StaticResource FocusAnim}"/>
+                </EventTrigger>
+                <EventTrigger RoutedEvent="LostFocus">
+                    <BeginStoryboard Storyboard="{StaticResource UnfocusAnim}"/>
+                </EventTrigger>
+            </StackPanel.Triggers>
+            <StackPanel.RenderTransform>
+                <TransformGroup>
+                    <SkewTransform AngleY="0"/>
+                </TransformGroup>
+            </StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal" Margin="2">
+                <Button Content="Копировать" Padding="5,2" Margin="1"/>
+                <Button Content="Вставить" Padding="5,2" Margin="1"/>
+                <Button Content="Вырезать" Padding="5,2" Margin="1"/>
+            </StackPanel>
+            <TextBox Text="третий блок" AcceptsReturn="True" MinWidth="150" MinHeight="80" Margin="1"/>
+        </StackPanel>
+
+        <StackPanel Name="Panel4" Canvas.Top="320" Canvas.Left="680" Focusable="True" Opacity="0.5">
+            <StackPanel.Resources>
+                <Storyboard x:Key="FocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="50" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="450" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="10" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+                <Storyboard x:Key="UnfocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="320" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="680" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.5" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="0" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="-10" Duration="0:0:0.4"/>
+                </Storyboard>
+            </StackPanel.Resources>
+            <StackPanel.Triggers>
+                <EventTrigger RoutedEvent="GotFocus">
+                    <BeginStoryboard Storyboard="{StaticResource FocusAnim}"/>
+                </EventTrigger>
+                <EventTrigger RoutedEvent="LostFocus">
+                    <BeginStoryboard Storyboard="{StaticResource UnfocusAnim}"/>
+                </EventTrigger>
+            </StackPanel.Triggers>
+            <StackPanel.RenderTransform>
+                <TransformGroup>
+                    <SkewTransform AngleY="-10"/>
+                </TransformGroup>
+            </StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal" Margin="2">
+                <Button Content="Копировать" Padding="5,2" Margin="1"/>
+                <Button Content="Вставить" Padding="5,2" Margin="1"/>
+                <Button Content="Вырезать" Padding="5,2" Margin="1"/>
+            </StackPanel>
+            <TextBox Text="четвертый блок" AcceptsReturn="True" MinWidth="150" MinHeight="80" Margin="1"/>
+        </StackPanel>
+
+        <StackPanel Name="Panel5" Canvas.Top="280" Canvas.Left="900" Focusable="True" Opacity="0.5">
+            <StackPanel.Resources>
+                <Storyboard x:Key="FocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="50" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="450" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="10" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="0" Duration="0:0:0.4"/>
+                </Storyboard>
+                <Storyboard x:Key="UnfocusAnim">
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Top)" To="280" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="(Canvas.Left)" To="900" Duration="0:0:0.4"/>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.5" Duration="0:0:0.4"/>
+                    <Int32Animation Storyboard.TargetProperty="(Panel.ZIndex)" To="0" Duration="0"/>
+                    <DoubleAnimation Storyboard.TargetProperty="RenderTransform.Children[0].AngleY" To="-20" Duration="0:0:0.4"/>
+                </Storyboard>
+            </StackPanel.Resources>
+            <StackPanel.Triggers>
+                <EventTrigger RoutedEvent="GotFocus">
+                    <BeginStoryboard Storyboard="{StaticResource FocusAnim}"/>
+                </EventTrigger>
+                <EventTrigger RoutedEvent="LostFocus">
+                    <BeginStoryboard Storyboard="{StaticResource UnfocusAnim}"/>
+                </EventTrigger>
+            </StackPanel.Triggers>
+            <StackPanel.RenderTransform>
+                <TransformGroup>
+                    <SkewTransform AngleY="-20"/>
+                </TransformGroup>
+            </StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal" Margin="2">
+                <Button Content="Копировать" Padding="5,2" Margin="1"/>
+                <Button Content="Вставить" Padding="5,2" Margin="1"/>
+                <Button Content="Вырезать" Padding="5,2" Margin="1"/>
+            </StackPanel>
+            <TextBox Text="пятый блок" AcceptsReturn="True" MinWidth="150" MinHeight="80" Margin="1"/>
+        </StackPanel>
+    </Canvas>
+
+</Window>
